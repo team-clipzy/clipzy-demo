@@ -1,0 +1,51 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--semantic-space-cluster) var(--semantic-space-gutter);
+  background: var(--semantic-bg-card);
+  border-bottom: 1px solid var(--semantic-border-soft);
+}
+
+.logo {
+  font-size: var(--semantic-font-heading-md);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-brand-primary);
+  text-decoration: none;
+}
+
+.langSwitch {
+  display: flex;
+  gap: var(--semantic-space-inline-tight);
+  padding: var(--semantic-space-inline-tight);
+  background: var(--semantic-bg-surface);
+  border-radius: var(--semantic-radius-pill);
+}
+
+.langButton,
+.langActive {
+  padding: var(--semantic-space-inline-tight) var(--semantic-space-cluster);
+  font-size: var(--semantic-font-body-sm);
+  border: none;
+  border-radius: var(--semantic-radius-pill);
+  cursor: pointer;
+  transition: background 200ms ease-out;
+}
+
+.langButton {
+  background: transparent;
+  color: var(--semantic-text-muted);
+}
+
+.langActive {
+  background: var(--semantic-brand-primary);
+  color: var(--semantic-text-on-brand);
+  font-weight: var(--primitive-font-weight-bold);
+}
+
+.langButton:focus-visible,
+.langActive:focus-visible,
+.logo:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}

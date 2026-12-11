@@ -1,0 +1,11 @@
+[
+  {
+    "key": "sample-1",
+    "youtubeId": "Zj8KIFEDGQQ",
+    "title": { "ko": "임시 샘플 영상 (T1에서 교체)", "en": "Temporary sample video (replaced in T1)" },
+    "channel": "CLIPZY",
+    "permission": "팀 소유 (CLIPZY 데모 영상)",
+    "subtitles": "sample-1.subtitles.json",
+    "quizzes": "sample-1.quizzes.json"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "CLIPZY — 좋아하는 유튜브 영상으로 영어 공부",
+    "description": "이중 자막으로 보고, 퀴즈로 확인하는 영어 공부. 로그인 없이 바로 써보세요."
+  },
+  "header": {
+    "home": "CLIPZY 홈",
+    "language": "언어 선택",
+    "ko": "한국어",
+    "en": "English"
+  },
+  "landing": {
+    "hero": {
+      "title": "좋아하는 유튜브 영상으로 영어 공부",
+      "subtitle": "영어·한국어 이중 자막으로 보고, 퀴즈로 바로 확인해요.",
+      "cta": "지금 써보기"
+    },
+    "placeholder": "소개 페이지는 T3에서 만들어요."
+  },
+  "player": {
+    "toQuiz": "퀴즈 풀기",
+    "placeholder": "이중 자막 플레이어는 T4에서 만들어요."
+  },
+  "quiz": {
+    "placeholder": "퀴즈는 T5에서 만들어요."
+  },
+  "common": {
+    "notFound": "영상을 찾을 수 없어요.",
+    "backHome": "처음으로"
+  }
+}

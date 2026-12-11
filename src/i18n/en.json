@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "CLIPZY — Learn English with the YouTube videos you love",
+    "description": "Watch with English–Korean dual subtitles and check yourself with quizzes. Try it now, no sign-up."
+  },
+  "header": {
+    "home": "CLIPZY home",
+    "language": "Choose language",
+    "ko": "한국어",
+    "en": "English"
+  },
+  "landing": {
+    "hero": {
+      "title": "Turn YouTube videos into English lessons",
+      "subtitle": "Korean learners watch with English–Korean dual subtitles, then check themselves with quick quizzes.",
+      "cta": "Try it now"
+    },
+    "placeholder": "The landing page will be built in T3."
+  },
+  "player": {
+    "toQuiz": "Take the quiz",
+    "placeholder": "The dual-subtitle player will be built in T4."
+  },
+  "quiz": {
+    "placeholder": "The quiz will be built in T5."
+  },
+  "common": {
+    "notFound": "We couldn't find that video.",
+    "backHome": "Back to home"
+  }
+}
