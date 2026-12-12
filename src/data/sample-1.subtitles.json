@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "start": 0.0,
+    "end": 4.7,
+    "en": "Hey everyone, welcome back to the channel.",
+    "ko": "여러분 안녕하세요, 채널에 다시 오신 걸 환영해요."
+  },
+  {
+    "id": 2,
+    "start": 4.7,
+    "end": 9.5,
+    "en": "Today I want to show you my morning routine.",
+    "ko": "오늘은 제 아침 루틴을 보여드리고 싶어요."
+  },
+  {
+    "id": 3,
+    "start": 9.5,
+    "end": 13.7,
+    "en": "I usually wake up around seven.",
+    "ko": "저는 보통 7시쯤 일어나요."
+  },
+  {
+    "id": 4,
+    "start": 13.7,
+    "end": 18.7,
+    "en": "The first thing I do is drink a glass of water.",
+    "ko": "제일 먼저 물 한 잔을 마셔요."
+  },
+  {
+    "id": 5,
+    "start": 18.7,
+    "end": 22.8,
+    "en": "Then I make a quick breakfast.",
+    "ko": "그다음 간단하게 아침을 만들어요."
+  },
+  {
+    "id": 6,
+    "start": 22.8,
+    "end": 27.4,
+    "en": "I try not to check my phone right away.",
+    "ko": "바로 휴대폰을 보지 않으려고 해요."
+  },
+  {
+    "id": 7,
+    "start": 27.4,
+    "end": 31.6,
+    "en": "It helps me stay focused all day.",
+    "ko": "그러면 하루 종일 집중하는 데 도움이 돼요."
+  },
+  {
+    "id": 8,
+    "start": 31.6,
+    "end": 35.9,
+    "en": "After that, I go for a short walk.",
+    "ko": "그다음 잠깐 산책을 해요."
+  },
+  {
+    "id": 9,
+    "start": 35.9,
+    "end": 40.0,
+    "en": "Fresh air really wakes me up.",
+    "ko": "바깥 공기를 마시면 정말 잠이 깨요."
+  },
+  {
+    "id": 10,
+    "start": 40.0,
+    "end": 44.6,
+    "en": "That's it for today. See you next time!",
+    "ko": "오늘은 여기까지예요. 다음에 또 봐요!"
+  }
+]

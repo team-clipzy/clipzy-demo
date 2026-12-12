@@ -1,5 +1,5 @@
 // src/data 검사 (SPEC 6장). 사용: node scripts/check-data.js [--strict]
-// --strict: 자막·퀴즈 파일이 없으면 실패 (T1 완료 기준). 기본은 경고만.
+// --strict: 자막·퀴즈 파일이 없거나 draft(임시 데이터)면 실패 (T1 완료 기준). 기본은 경고만.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -63,6 +63,8 @@ videos.forEach((v, i) => {
   if (!/^[\w-]{11}$/.test(v.youtubeId || '')) at('youtubeId는 11자');
   if (!isLangText(v.title)) at('title.ko·en 필요');
   if (!isText(v.permission)) at('permission(팀 소유·사용 허락) 필요');
+  // draft: 개발용 임시 데이터(영상과 자막이 안 맞음). T1에서 실제 데이터로 바꾸고 지운다
+  if (v.draft) (strict ? errors : warnings).push(`videos.json [${i}] ${v.key}: 임시 데이터(draft) — T1에서 교체`);
 
   let sentenceIds = null;
   for (const field of ['subtitles', 'quizzes']) {

@@ -1,0 +1,35 @@
+.toggle {
+  display: inline-flex;
+  gap: var(--semantic-space-inline-tight);
+  padding: var(--semantic-space-inline-tight);
+  background: var(--semantic-bg-surface);
+  border-radius: var(--semantic-radius-pill);
+}
+
+.option,
+.active {
+  padding: var(--semantic-space-inline-tight) var(--semantic-space-cluster);
+  font-size: var(--semantic-font-body-sm);
+  border: none;
+  border-radius: var(--semantic-radius-pill);
+  cursor: pointer;
+  transition: background 200ms ease-out;
+}
+
+.option {
+  background: transparent;
+  color: var(--semantic-text-muted);
+}
+
+.active {
+  background: var(--semantic-bg-card);
+  color: var(--semantic-text-ink);
+  font-weight: var(--primitive-font-weight-bold);
+  box-shadow: var(--semantic-shadow-subtle);
+}
+
+.option:focus-visible,
+.active:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
