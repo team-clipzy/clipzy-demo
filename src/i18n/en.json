@@ -7,15 +7,84 @@
     "home": "CLIPZY home",
     "language": "Choose language",
     "ko": "한국어",
-    "en": "English"
+    "en": "English",
+    "try": "Try it",
+    "contact": "Contact"
   },
   "landing": {
     "hero": {
-      "title": "Turn YouTube videos into English lessons",
-      "subtitle": "Korean learners watch with English–Korean dual subtitles, then check themselves with quick quizzes.",
-      "cta": "Try it now"
+      "title": "Turn your videos into English lessons",
+      "subtitle": "Korean learners watch with English–Korean dual subtitles, then check what they understood with quick quizzes. Try it now, no sign-up.",
+      "ctaTry": "Try it on the web",
+      "ctaContact": "Contact us"
     },
-    "placeholder": "The landing page will be built in T3."
+    "badges": {
+      "label": "CLIPZY at a glance",
+      "noLogin": "No sign-up to try",
+      "free": "Free",
+      "bilingual": "Korean & English"
+    },
+    "preview": {
+      "title": "How it works",
+      "caption": "English subtitles with Korean translations for Korean learners sit next to the video, and the current line is highlighted.",
+      "label": "Example of the CLIPZY dual-subtitle screen",
+      "video": "Video",
+      "panel": "Subtitles"
+    },
+    "features": {
+      "title": "What learners can do",
+      "dual": {
+        "title": "Dual subtitles",
+        "body": "Each English line comes with its Korean meaning. Tap a line to jump to that scene."
+      },
+      "quiz": {
+        "title": "Video quizzes",
+        "body": "True/false and fill-in-the-blank questions built from lines in the video, with an explanation after each answer."
+      },
+      "result": {
+        "title": "Results",
+        "body": "See the score, then try again or move on to another video."
+      }
+    },
+    "proof": {
+      "text": "First launched as a Chrome extension · used by 48 real learners"
+    },
+    "creators": {
+      "eyebrow": "For creators",
+      "title": "Your videos, as English lessons for Korean learners",
+      "benefit1": "Your video plays in the official YouTube player, so every view counts toward your channel.",
+      "benefit2": "We build a study screen from the subtitles you uploaded, with Korean translations.",
+      "benefit3": "Your channel name and link appear on the study screen.",
+      "cta": "Partner with us"
+    },
+    "faq": {
+      "title": "FAQ",
+      "q1": {
+        "q": "Is it free?",
+        "a": "Yes, the demo is free."
+      },
+      "q2": {
+        "q": "Do I need to sign in?",
+        "a": "No. You can try it right on this page. Nothing is saved, though."
+      },
+      "q3": {
+        "q": "Which videos are used?",
+        "a": "Only videos from partner creators or used with permission. Subtitles are based on the ones the creator uploaded."
+      },
+      "q4": {
+        "q": "How can creators join?",
+        "a": "Send us your channel link with “Partner with us”. We'll review it and get back to you."
+      },
+      "q5": {
+        "q": "Does it work on phones?",
+        "a": "Yes, it works in mobile browsers too."
+      }
+    }
+  },
+  "footer": {
+    "team": "Team CLIPZY",
+    "contact": "Contact",
+    "copyright": "© 2026 CLIPZY"
   },
   "player": {
     "toQuiz": "Take the quiz",
@@ -26,6 +95,7 @@
   },
   "common": {
     "notFound": "We couldn't find that video.",
-    "backHome": "Back to home"
+    "backHome": "Back to home",
+    "newTab": "Opens in a new tab"
   }
 }

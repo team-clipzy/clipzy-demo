@@ -2,6 +2,7 @@ import { Navigate, Outlet, useLocation, useParams } from 'react-router-dom';
 import LanguageProvider from '../../i18n/LanguageProvider.jsx';
 import { DEFAULT_LANG, isSupportedLang } from '../../i18n/config.js';
 import Header from '../Header/Header.jsx';
+import Footer from '../Footer/Footer.jsx';
 import styles from './LanguageLayout.module.css';
 
 export default function LanguageLayout() {
@@ -21,6 +22,7 @@ export default function LanguageLayout() {
         <main className={styles.main}>
           <Outlet />
         </main>
+        <Footer />
       </div>
     </LanguageProvider>
   );

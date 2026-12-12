@@ -1,0 +1,27 @@
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--semantic-space-gutter);
+  padding: var(--semantic-space-divider) var(--semantic-space-gutter);
+  font-size: var(--semantic-font-body-sm);
+  color: var(--semantic-text-muted);
+  background: var(--semantic-bg-card);
+  border-top: 1px solid var(--semantic-border-soft);
+}
+
+.team {
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+}
+
+.link {
+  color: var(--semantic-text-muted);
+  text-decoration: underline;
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}

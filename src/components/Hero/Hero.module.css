@@ -1,0 +1,102 @@
+.hero {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: var(--semantic-space-section);
+  padding: var(--semantic-space-screen-edge) var(--semantic-space-section);
+  text-align: center;
+  background: var(--semantic-brand-wash);
+  border-radius: var(--semantic-radius-hero);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--semantic-space-gutter);
+}
+
+.title {
+  font-size: var(--semantic-font-display);
+  font-weight: var(--primitive-font-weight-bold);
+  line-height: 1.3;
+  color: var(--semantic-text-ink);
+  word-break: keep-all;
+}
+
+.subtitle {
+  max-width: 36em;
+  font-size: var(--semantic-font-body-lg);
+  line-height: 1.6;
+  color: var(--semantic-text-body);
+  word-break: keep-all;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--semantic-space-cluster);
+  margin-top: var(--semantic-space-inline);
+}
+
+.primary,
+.secondary {
+  padding: var(--semantic-space-cluster) var(--semantic-space-section);
+  font-size: var(--semantic-font-body-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  border-radius: var(--semantic-radius-button);
+  text-decoration: none;
+  transition: background 200ms ease-out;
+}
+
+.primary {
+  background: var(--semantic-brand-primary);
+  color: var(--semantic-text-ink);
+}
+
+.primary:hover {
+  background: var(--semantic-brand-primary-hover);
+}
+
+.secondary {
+  background: var(--semantic-bg-card);
+  color: var(--semantic-text-ink);
+  border: 1px solid var(--semantic-border-default);
+}
+
+.secondary:hover {
+  background: var(--semantic-bg-surface);
+}
+
+.primary:focus-visible,
+.secondary:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
+.character {
+  width: 120px;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    padding: var(--semantic-space-screen-edge);
+  }
+
+  .text {
+    align-items: flex-start;
+  }
+
+  .actions {
+    justify-content: flex-start;
+  }
+
+  .character {
+    width: 200px;
+  }
+}
