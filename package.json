@@ -9,7 +9,9 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "i18n:check": "node scripts/check-i18n.js",
-    "check": "npm run i18n:check && npm run lint && npm run build"
+    "check": "npm run i18n:check && npm run data:check && npm run lint && npm run build",
+    "data:check": "node scripts/check-data.js",
+    "srt": "node scripts/srt-to-json.js"
   },
   "dependencies": {
     "react": "^19.2.0",
