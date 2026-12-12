@@ -102,7 +102,39 @@
     "quizReady": "Video finished! Check what you caught with a quiz."
   },
   "quiz": {
-    "placeholder": "The quiz will be built in T5."
+    "backToVideo": "Back to the video",
+    "progressLabel": "Quiz progress",
+    "choicesLabel": "Choices",
+    "check": "Check answer",
+    "next": "Next question",
+    "seeResult": "See results",
+    "ox": {
+      "title": "True or false",
+      "instruction": "Does the explanation match the English sentence? Choose O if it does, X if it doesn't.",
+      "O": "True",
+      "X": "False"
+    },
+    "blank": {
+      "title": "Fill in the blank",
+      "instruction": "Choose the word that fits the blank.",
+      "empty": "blank"
+    },
+    "feedback": {
+      "correct": "Correct!",
+      "wrong": "Not quite.",
+      "answerIs": "The answer is",
+      "rewatch": "Watch this scene again"
+    },
+    "result": {
+      "scorePrefix": "Score",
+      "perfect": "Perfect! You caught every line.",
+      "good": "Nice work! Listen again to the lines you missed.",
+      "retry": "No worries. Watch the video once more and try again.",
+      "rewatch": "Watch the video again",
+      "otherVideo": "Try another video",
+      "contact": "Contact us",
+      "retryButton": "Try again"
+    }
   },
   "common": {
     "notFound": "We couldn't find that video.",

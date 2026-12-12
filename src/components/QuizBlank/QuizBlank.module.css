@@ -1,0 +1,119 @@
+.quiz {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-gutter);
+}
+
+.instruction {
+  font-size: var(--semantic-font-body-md);
+  color: var(--semantic-text-muted);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline);
+  padding: var(--semantic-space-section);
+  background: var(--semantic-bg-card);
+  border-radius: var(--semantic-radius-card);
+  box-shadow: var(--semantic-shadow-card);
+}
+
+.sentence {
+  font-size: var(--semantic-font-heading-sm);
+  font-weight: var(--primitive-font-weight-bold);
+  line-height: 1.5;
+  color: var(--semantic-text-ink);
+}
+
+.statement {
+  font-size: var(--semantic-font-body-lg);
+  line-height: 1.5;
+  color: var(--semantic-text-body);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--semantic-space-inline);
+}
+
+.blank,
+.blankFilled {
+  display: inline-block;
+  min-width: 4em;
+  margin: 0 var(--semantic-space-inline-tight);
+  padding: 0 var(--semantic-space-inline-tight);
+  text-align: center;
+  border-bottom: 2px solid var(--semantic-text-ink);
+}
+
+.blankFilled {
+  background: var(--semantic-brand-wash);
+}
+
+@media (min-width: 768px) {
+  .options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.option,
+.selected,
+.correct,
+.wrong {
+  min-height: 52px;
+  padding: var(--semantic-space-cluster) var(--semantic-space-gutter);
+  font-size: var(--semantic-font-body-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  background: var(--semantic-bg-card);
+  border: 2px solid var(--semantic-border-default);
+  border-radius: var(--semantic-radius-button);
+  cursor: pointer;
+  transition: background 200ms ease-out, border-color 200ms ease-out;
+}
+
+.option:hover:not(:disabled) {
+  background: var(--semantic-brand-wash);
+}
+
+.selected {
+  background: var(--semantic-brand-wash);
+  border-color: var(--semantic-state-choice);
+}
+
+.correct {
+  background: var(--semantic-state-correct);
+  border-color: var(--semantic-state-correct);
+}
+
+.wrong {
+  background: var(--semantic-state-incorrect-bg);
+  border-color: var(--semantic-state-danger);
+}
+
+.option:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.correct:disabled,
+.wrong:disabled {
+  cursor: default;
+}
+
+.option:focus-visible,
+.selected:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
