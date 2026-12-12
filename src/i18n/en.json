@@ -47,13 +47,13 @@
       }
     },
     "proof": {
-      "text": "First launched as a Chrome extension · used by 48 real learners"
+      "text": "First launched as a Chrome extension and shaped by feedback from real learners"
     },
     "creators": {
       "eyebrow": "For creators",
       "title": "Your videos, as English lessons for Korean learners",
       "benefit1": "Your video plays in the official YouTube player, so every view counts toward your channel.",
-      "benefit2": "We build a study screen from the subtitles you uploaded, with Korean translations.",
+      "benefit2": "Once we partner, we build a study screen from the subtitles you uploaded, with Korean translations.",
       "benefit3": "Your channel name and link appear on the study screen.",
       "cta": "Partner with us"
     },
@@ -69,7 +69,7 @@
       },
       "q3": {
         "q": "Which videos are used?",
-        "a": "Only videos from partner creators or used with permission. Subtitles are based on the ones the creator uploaded."
+        "a": "Only partner creators' videos, videos used with permission, and public domain videos. The demo video is from VOA Learning English (public domain)."
       },
       "q4": {
         "q": "How can creators join?",
@@ -99,7 +99,8 @@
     "listLabel": "Subtitle lines",
     "hint": "Tap a line to jump to that scene.",
     "learnerNote": "Korean translations are for Korean learners.",
-    "quizReady": "Video finished! Check what you caught with a quiz."
+    "quizReady": "Video finished! Check what you caught with a quiz.",
+    "source": "Original"
   },
   "quiz": {
     "backToVideo": "Back to the video",

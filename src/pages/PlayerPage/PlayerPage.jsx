@@ -59,6 +59,19 @@ export default function PlayerPage() {
         <div className={styles.videoBox}>
           <div ref={containerRef} className={styles.video} aria-label={t('player.videoLabel')} />
           {error && <p className={styles.error} role="alert">{t('player.loadError')}</p>}
+          {video.credit && (
+            <p className={styles.credit}>
+              {pick(video.credit)}
+              {video.sourceUrl && (
+                <>
+                  {' · '}
+                  <a href={video.sourceUrl} target="_blank" rel="noopener noreferrer" title={t('common.newTab')}>
+                    {t('player.source')}
+                  </a>
+                </>
+              )}
+            </p>
+          )}
         </div>
 
         <div className={styles.panelBox}>
