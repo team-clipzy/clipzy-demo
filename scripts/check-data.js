@@ -62,7 +62,11 @@ videos.forEach((v, i) => {
   keys.add(v.key);
   if (!/^[\w-]{11}$/.test(v.youtubeId || '')) at('youtubeId는 11자');
   if (!isLangText(v.title)) at('title.ko·en 필요');
-  if (!isText(v.permission)) at('permission(팀 소유·사용 허락) 필요');
+  if (!isText(v.permission)) at('permission(팀 소유·사용 허락·퍼블릭 도메인) 필요');
+  if (/퍼블릭 도메인|public domain/i.test(v.permission || '')) {
+    if (!isLangText(v.credit)) at('퍼블릭 도메인 영상은 credit.ko·en 필요 (SPEC 3장 8번)');
+    if (!/^https:\/\//.test(v.sourceUrl || '')) at('퍼블릭 도메인 영상은 sourceUrl(원문 https 링크) 필요');
+  }
   // draft: 개발용 임시 데이터(영상과 자막이 안 맞음). T1에서 실제 데이터로 바꾸고 지운다
   if (v.draft) (strict ? errors : warnings).push(`videos.json [${i}] ${v.key}: 임시 데이터(draft) — T1에서 교체`);
 

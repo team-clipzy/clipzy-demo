@@ -49,6 +49,21 @@
   border: 0;
 }
 
+.credit {
+  font-size: var(--semantic-font-caption);
+  color: var(--semantic-text-muted);
+}
+
+.credit a {
+  color: var(--semantic-text-muted);
+  text-decoration: underline;
+}
+
+.credit a:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
 .error {
   font-size: var(--semantic-font-body-md);
   color: var(--semantic-state-danger);
