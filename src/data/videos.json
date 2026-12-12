@@ -1,15 +1,20 @@
 [
   {
-    "key": "sample-1",
-    "youtubeId": "Zj8KIFEDGQQ",
+    "key": "bottom-line",
+    "youtubeId": "XXXXXXXXXXX",
     "title": {
-      "ko": "아침 루틴 (개발용 임시 데이터)",
-      "en": "Morning routine (temporary dev data)"
+      "ko": "English in a Minute: The Bottom Line",
+      "en": "English in a Minute: The Bottom Line"
     },
-    "channel": "CLIPZY",
-    "permission": "팀 소유 (CLIPZY 데모 영상)",
-    "subtitles": "sample-1.subtitles.json",
-    "quizzes": "sample-1.quizzes.json",
+    "channel": "VOA Learning English",
+    "permission": "퍼블릭 도메인 (VOA Learning English, 2025-01-06)",
+    "credit": {
+      "ko": "영상·원고: VOA Learning English (퍼블릭 도메인)",
+      "en": "Video and script: VOA Learning English (public domain)"
+    },
+    "sourceUrl": "https://learningenglish.voanews.com/a/7909060.html",
+    "subtitles": "bottom-line.subtitles.json",
+    "quizzes": "bottom-line.quizzes.json",
     "draft": true
   }
 ]
