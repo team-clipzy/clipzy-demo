@@ -47,7 +47,7 @@
       }
     },
     "proof": {
-      "text": "First launched as a Chrome extension · used by 48 real learners"
+      "text": "First launched as a Chrome extension and shaped by feedback from real learners"
     },
     "creators": {
       "eyebrow": "For creators",
@@ -69,7 +69,7 @@
       },
       "q3": {
         "q": "Which videos are used?",
-        "a": "Only partner creators' videos, videos used with permission, and openly licensed videos. The demo video is from VOA Learning English (public domain)."
+        "a": "Only partner creators' videos, videos used with permission, and public domain videos. The demo video is from VOA Learning English (public domain)."
       },
       "q4": {
         "q": "How can creators join?",

@@ -40,7 +40,7 @@ CLIPZY **서비스 소개 페이지 + 바로 써보는 체험 데모**다. 로�
 4. **샘플 영상은 아래 셋 중 하나만** 쓴다.
    - 팀 소유 영상
    - 사용 허락을 받은 영상 (노션 컨택 리스트 "데모 영상 사용 허락"으로 확인)
-   - **퍼블릭 도메인 영상: VOA Learning English 자체 제작물** (Let's Learn English, English in a Minute, Everyday Grammar 등). VOA 공식 안내상 Learning English 텍스트·MP3·영상은 퍼블릭 도메인이고 출처를 밝히면 교육·상업 목적 재게시 가능. **AP·Reuters 등 통신사 화면이 들어간 뉴스 영상은 제외**(통신사 저작권).
+   - **퍼블릭 도메인 영상: VOA Learning English 자체 제작물** (Let's Learn English, English in a Minute, Everyday Grammar 등). VOA 공식 안내([learningenglish.voanews.com/p/6861.html](https://learningenglish.voanews.com/p/6861.html))상 Learning English 텍스트·MP3·사진·영상은 퍼블릭 도메인이고 출처를 밝히면 교육·상업 목적 재게시 가능. **AP·Reuters·AFP 자료가 들어간 영상은 제외**(통신사 저작권).
    - 쓰지 않는 것: TED-Ed(유튜브 표준 라이선스, 별도 라이선스 필요), TED Talk(CC BY-NC-ND: 비상업·변경 금지라 번역·퀴즈·제휴 페이지와 충돌), 그 밖에 허락 없는 외부 영상.
 5. **자막 텍스트를 서버에 저장하지 않는다.** (이번 범위에는 서버 자체가 없다.)
 6. 유튜브 로고·채널 로고를 허락 없이 홍보용으로 쓰지 않는다.
@@ -320,7 +320,7 @@ clipzy-demo/
 | 2026-12-11 | 한·영 두 언어 필수, 주소로 언어 구분(`/ko`, `/en`), 라이브러리 없이 `useT()` | 해외 크리에이터 컨택. 문구 수가 적어 i18n 라이브러리 불필요 |
 | 2026-12-11 | 소개 페이지 구조는 heimdex.co 참고(히어로 CTA 2개, 신뢰 배지, 미리보기, FAQ), 섹션 9개로 확장 | 깔끔한 소개 + 바로 체험 흐름. T3 1일 → 1.5일 |
 | 2026-12-11 | Jira EDSD에 에픽 + 작업별 이슈로 관리, 담당 김현재 | 작업 추적 |
-| 2026-12-11 | 배포 설정은 `vercel.json`과 `public/_redirects`(Netlify) 둘 다 둠 | 배포처 미정. 둘 다 SPA 새로고침 404 방지 |
+| 2026-12-11 | ~~배포 설정은 `vercel.json`과 `public/_redirects`(Netlify) 둘 다 둠~~ → 12-12 Vercel 확정 후 `_redirects` 삭제 | 배포처 미정. 둘 다 SPA 새로고침 404 방지 |
 | 2026-12-11 | `videos.json`의 임시 영상은 팀 데모 영상(Zj8KIFEDGQQ) | T1에서 실제 샘플로 교체 |
 | 2026-12-11 | 디자인·프론트 컨벤션 확정(4-1, 4-2장), 기존 tokens.css 그대로 사용 | 사람·에이전트 누가 작업해도 같은 결과 |
 | 2026-12-12 | `reset.css`의 `min-width: 402px` → `320px` | 확장 사이드패널 폭이 남아 있어 375px 화면 오른쪽이 잘림(`overflow-x: hidden`) |
@@ -329,7 +329,7 @@ clipzy-demo/
 | 2026-12-12 | 소개 페이지 제품 미리보기는 정적 목업(`src/data/preview-lines.json`), 유튜브 영상 없음 | T4 전이라 실제 화면 없음. T4 후 스크린샷·GIF로 교체 가능 |
 | 2026-12-12 | `VITE_CONTACT_URL`이 비어 있으면 문의 버튼은 `/:lang#creators`로 이동 | 문의 창구 미정(10장) |
 | 2026-12-12 | 성과 한 줄은 CLIP README 기준: 웹스토어 출시, 실사용자 48명 | 근거 있는 숫자만 |
-| 2026-12-12 | 배포처 Vercel 확정. `vercel.json`에 framework·빌드 명령·출력 폴더 명시. `public/_redirects`(Netlify)는 남겨 둠 | 팀 결정. 설정이 코드에 있어 누가 연결해도 같음 |
+| 2026-12-12 | 배포처 Vercel 확정. `vercel.json`에 framework·빌드 명령·출력 폴더 명시. `public/_redirects`(Netlify)는 삭제 | 팀 결정. 설정이 코드에 있어 누가 연결해도 같음 |
 | 2026-12-12 | `npm run check`에 데이터 검사(`check-data.js`) 추가. 자막·퀴즈 파일 없으면 기본은 경고, `--strict`면 실패 | T1 전에도 check가 통과해야 다른 작업 가능 |
 | 2026-12-12 | T1 전에 개발용 임시 자막·퀴즈(`sample-1`)를 넣고 `videos.json`에 `"draft": true` 표시. `--strict` 검사는 draft면 실패 | 영상 기다리지 않고 T4·T5 개발. 실제 데이터와 섞이지 않게 |
 | 2026-12-12 | 플레이어는 `youtube-nocookie.com` 호스트, `cc_load_policy: 0`(유튜브 자체 자막 끔), `?t=초`로 시작 위치 | 개인정보 쿠키 최소화, 자막은 옆 패널만. 퀴즈 "이 장면 다시 보기"에 사용 |
@@ -342,10 +342,14 @@ clipzy-demo/
 | 2026-12-12 | **체험 영상 출처를 VOA Learning English(퍼블릭 도메인)로 확대**. 3장 4·8번 수정, `credit`·`sourceUrl` 추가 | 팀 소유 영상(Zj8KIFEDGQQ)은 확장 사용법 데모라 영어 대사가 거의 없음. 외부 영상 중 번역·퀴즈까지 합법적으로 가능한 건 퍼블릭 도메인뿐 |
 | 2026-12-12 | TED-Ed·TED Talk, 예전 RDS 자막은 쓰지 않음 | TED-Ed는 CC 아님(별도 라이선스). TED Talk은 NC·ND. RDS 자막은 유튜브에서 가져온 것. 사이트 문구("허락·공개 라이선스 영상만")와도 충돌 |
 | 2026-12-12 | 소개 페이지 문구 수정: FAQ q3에 VOA 체험 영상 명시, 크리에이터 혜택 2번은 "제휴하면"으로 | 체험 영상(VOA)과 크리에이터 제휴 설명이 서로 오해되지 않게 |
+| 2026-12-12 | `/` 리다이렉트가 쿼리·해시 유지(`RootRedirect`). `/#creators` → `/en#creators` | 컨택 메일 링크(`/#creators`)에서 해시가 빠지던 버그 (PR #1 리뷰) |
+| 2026-12-12 | 성과 한 줄에서 사용자 수 숫자 뺌 | 자료마다 48명·61명 등 다름(집계 기간·기준 차이). 팀이 숫자·기준 확정하면 다시 넣기 (10장) |
+| 2026-12-12 | FAQ q3 "공개 라이선스 영상" → "퍼블릭 도메인 영상" | CC 영상(TED Talk 등)까지 포함하는 걸로 읽히지 않게 (PR #6 리뷰) |
 
 ## 10. 열린 질문 (팀 확정 필요)
 
 - [ ] 레포 이름 (예: `team-clipzy/clipzy-demo`) — 사람이 생성 후 에이전트에 연결
+- [ ] 성과 한 줄에 넣을 사용자 수와 기준(예: 웹스토어 설치 수, 기간 내 실사용자) — 자료마다 48·61명으로 다름
 - [x] 샘플 영상 출처: VOA Learning English 퍼블릭 도메인 영상 (2026-12-12). 구체적인 영상 1개 선정은 남음
 - [ ] 크리에이터 혜택 문구 3줄 — 초안 들어가 있음(`landing.creators.benefit1~3`), 팀 확정 필요
 - [ ] 문의 창구: 구글폼 / 메일
@@ -356,6 +360,8 @@ clipzy-demo/
 ## 11. 진행 상황 기록
 
 작업할 때마다 맨 위에 한 줄 추가한다. 형식: `날짜 · 작업 ID · 누가(사람/에이전트) · 한 일 · 다음 할 일`
+
+- 2026-12-12 · 리뷰 반영 · Claude · `/` 해시 유지, 성과 문구 숫자 제거, FAQ q3 "퍼블릭 도메인", SPEC VOA 근거 링크·AFP, `public/_redirects` 삭제 · 다음: PR #1~#6 순서대로 머지, VOA 영상 선정
 
 - 2026-12-12 · T1 · Claude · 영상 출처 정책 변경(VOA 퍼블릭 도메인 허용, TED·RDS 자막 금지), `credit`·`sourceUrl` 필드와 검사, 플레이어 출처 표시, FAQ·크리에이터 문구 수정 · 다음: VOA 영상 1개 선정 → 원고·타이밍 → 변환 → 퀴즈
 
