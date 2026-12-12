@@ -33,7 +33,7 @@ function cleanText(lines) {
 }
 
 export function parseCues(raw) {
-  const blocks = raw.replace(/^﻿/, '').replace(/\r/g, '').split(/\n{2,}/);
+  const blocks = raw.replace(/^\uFEFF/, '').replace(/\r/g, '').split(/\n{2,}/);
   const cues = [];
   for (const block of blocks) {
     const lines = block.split('\n').filter((l) => l.trim() !== '');
