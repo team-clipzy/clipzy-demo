@@ -10,7 +10,7 @@
 
 html, body {
   width: 100%;
-  min-width: 402px;
+  min-width: 320px;        /* 웹 데모: 확장 사이드패널 402px → 320px (SPEC 9장) */
   overflow-x: hidden;        /* 가로 스크롤 차단 */
 
   /* 스크롤바 숨기기 (스크롤은 가능) */
@@ -25,7 +25,7 @@ body::-webkit-scrollbar {
 
 #root {
   width: 100%;
-  min-width: 402px;
+  min-width: 320px;        /* 웹 데모: 확장 사이드패널 402px → 320px (SPEC 9장) */
 }
 
 /* 링크 기본 스타일 제거 */

@@ -1,0 +1,62 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-section);
+}
+
+.heading {
+  font-size: var(--semantic-font-heading-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--semantic-space-gutter);
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline);
+  padding: var(--semantic-space-section);
+  background: var(--semantic-bg-card);
+  border-radius: var(--semantic-radius-card);
+  box-shadow: var(--semantic-shadow-card);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: var(--semantic-space-inline);
+  font-size: var(--semantic-font-body-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  background: var(--semantic-brand-tint);
+  border-radius: var(--semantic-radius-chip);
+}
+
+.cardTitle {
+  font-size: var(--semantic-font-heading-sm);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+}
+
+.cardBody {
+  font-size: var(--semantic-font-body-md);
+  line-height: 1.6;
+  color: var(--semantic-text-body);
+  word-break: keep-all;
+}
+
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
