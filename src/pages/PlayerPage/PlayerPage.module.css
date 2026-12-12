@@ -1,16 +1,172 @@
 .page {
   display: flex;
   flex-direction: column;
-  gap: var(--semantic-space-cluster);
+  gap: var(--semantic-space-section);
+}
+
+.titleRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline-tight);
 }
 
 .title {
   font-size: var(--semantic-font-heading-lg);
   font-weight: var(--primitive-font-weight-bold);
   color: var(--semantic-text-ink);
+  word-break: keep-all;
 }
 
-.note {
+.channel {
   font-size: var(--semantic-font-body-md);
   color: var(--semantic-text-muted);
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-gutter);
+}
+
+.videoBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline);
+}
+
+.video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--semantic-text-ink);
+  border-radius: var(--semantic-radius-card);
+}
+
+.video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.error {
+  font-size: var(--semantic-font-body-md);
+  color: var(--semantic-state-danger);
+}
+
+.panelBox {
+  height: 50vh;
+  min-height: 320px;
+}
+
+.panelInner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-cluster);
+  height: 100%;
+  padding: var(--semantic-space-gutter);
+  background: var(--semantic-bg-card);
+  border-radius: var(--semantic-radius-card);
+  box-shadow: var(--semantic-shadow-card);
+}
+
+.panelHead {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--semantic-space-inline);
+}
+
+.hint,
+.learnerNote {
+  font-size: var(--semantic-font-caption);
+  color: var(--semantic-text-muted);
+}
+
+.learnerNote {
+  font-weight: var(--primitive-font-weight-bold);
+}
+
+.panelBody {
+  flex: 1;
+  min-height: 0;
+}
+
+.quizBar,
+.quizBarEnded {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--semantic-space-cluster);
+  padding: var(--semantic-space-gutter);
+  border-radius: var(--semantic-radius-card);
+  transition: background 200ms ease-out;
+}
+
+.quizBarEnded {
+  background: var(--semantic-brand-wash);
+}
+
+.quizReady {
+  flex: 1;
+  font-size: var(--semantic-font-body-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+}
+
+.quizButton {
+  padding: var(--semantic-space-cluster) var(--semantic-space-section);
+  font-size: var(--semantic-font-body-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  background: var(--semantic-brand-primary);
+  border-radius: var(--semantic-radius-button);
+  text-decoration: none;
+  transition: background 200ms ease-out;
+}
+
+.quizButton:hover {
+  background: var(--semantic-brand-primary-hover);
+}
+
+.quizButton:focus-visible,
+.backLink:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--semantic-space-gutter);
+  padding: var(--semantic-space-screen-edge) 0;
+  color: var(--semantic-text-body);
+}
+
+.backLink {
+  color: var(--semantic-text-ink);
+  text-decoration: underline;
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+
+  /* 패널 높이를 영상 높이에 맞춘다 */
+  .panelBox {
+    position: relative;
+    height: auto;
+    min-height: 0;
+    align-self: stretch;
+  }
+
+  .panelInner {
+    position: absolute;
+    inset: 0;
+  }
 }

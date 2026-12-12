@@ -2,10 +2,14 @@
   {
     "key": "sample-1",
     "youtubeId": "Zj8KIFEDGQQ",
-    "title": { "ko": "임시 샘플 영상 (T1에서 교체)", "en": "Temporary sample video (replaced in T1)" },
+    "title": {
+      "ko": "아침 루틴 (개발용 임시 데이터)",
+      "en": "Morning routine (temporary dev data)"
+    },
     "channel": "CLIPZY",
     "permission": "팀 소유 (CLIPZY 데모 영상)",
     "subtitles": "sample-1.subtitles.json",
-    "quizzes": "sample-1.quizzes.json"
+    "quizzes": "sample-1.quizzes.json",
+    "draft": true
   }
 ]

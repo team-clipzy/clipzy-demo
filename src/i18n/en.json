@@ -88,7 +88,18 @@
   },
   "player": {
     "toQuiz": "Take the quiz",
-    "placeholder": "The dual-subtitle player will be built in T4."
+    "videoLabel": "YouTube video player",
+    "loadError": "We couldn't load the video. Please refresh the page.",
+    "modeLabel": "Subtitle display",
+    "mode": {
+      "both": "Both",
+      "en": "English",
+      "ko": "Korean"
+    },
+    "listLabel": "Subtitle lines",
+    "hint": "Tap a line to jump to that scene.",
+    "learnerNote": "Korean translations are for Korean learners.",
+    "quizReady": "Video finished! Check what you caught with a quiz."
   },
   "quiz": {
     "placeholder": "The quiz will be built in T5."

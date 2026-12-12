@@ -1,27 +1,91 @@
-import { Link, useParams } from 'react-router-dom';
+import { useMemo, useState } from 'react';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import useT from '../../i18n/useT.js';
-import videos from '../../data/videos.json';
+import { getVideoData } from '../../data/videoData.js';
+import useYouTubePlayer, { PLAYER_STATE } from '../../hooks/useYouTubePlayer.js';
+import SubtitlePanel from '../../components/SubtitlePanel/SubtitlePanel.jsx';
+import SubtitleModeToggle from '../../components/SubtitleModeToggle/SubtitleModeToggle.jsx';
 import styles from './PlayerPage.module.css';
 
-// T4에서 이중 자막 플레이어(F2)로 채운다.
+// start <= t < end 인 문장 위치. 없으면 -1
+function findActiveIndex(subtitles, t) {
+  let lo = 0;
+  let hi = subtitles.length - 1;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    const s = subtitles[mid];
+    if (t < s.start) hi = mid - 1;
+    else if (t >= s.end) lo = mid + 1;
+    else return mid;
+  }
+  return -1;
+}
+
+// F2 이중 자막 플레이어
 export default function PlayerPage() {
   const { t, pick, lang } = useT();
   const { videoKey } = useParams();
-  const video = videos.find((v) => v.key === videoKey);
+  const [searchParams] = useSearchParams();
+  const data = useMemo(() => getVideoData(videoKey), [videoKey]);
+  const startSeconds = Math.max(0, Number(searchParams.get('t')) || 0);
+  const [mode, setMode] = useState('both');
 
-  if (!video) {
+  const { containerRef, error, state, currentTime, seekTo } = useYouTubePlayer(
+    data?.video.youtubeId,
+    { startSeconds },
+  );
+
+  if (!data) {
     return (
-      <section className={styles.page}>
+      <section className={styles.empty}>
         <p>{t('common.notFound')}</p>
-        <Link to={`/${lang}`}>{t('common.backHome')}</Link>
+        <Link to={`/${lang}`} className={styles.backLink}>{t('common.backHome')}</Link>
       </section>
     );
   }
 
+  const { video, subtitles } = data;
+  const activeIndex = findActiveIndex(subtitles, currentTime);
+  const ended = state === PLAYER_STATE.ENDED;
+
   return (
-    <section className={styles.page}>
-      <h1 className={styles.title}>{pick(video.title)}</h1>
-      <p className={styles.note}>{t('player.placeholder')}</p>
+    <section className={styles.page} aria-labelledby="player-title">
+      <div className={styles.titleRow}>
+        <h1 id="player-title" className={styles.title}>{pick(video.title)}</h1>
+        <p className={styles.channel}>{video.channel}</p>
+      </div>
+
+      <div className={styles.layout}>
+        <div className={styles.videoBox}>
+          <div ref={containerRef} className={styles.video} aria-label={t('player.videoLabel')} />
+          {error && <p className={styles.error} role="alert">{t('player.loadError')}</p>}
+        </div>
+
+        <div className={styles.panelBox}>
+          <div className={styles.panelInner}>
+            <div className={styles.panelHead}>
+              <SubtitleModeToggle mode={mode} onChange={setMode} />
+              <p className={styles.hint}>{t('player.hint')}</p>
+              {lang === 'en' && <p className={styles.learnerNote}>{t('player.learnerNote')}</p>}
+            </div>
+            <div className={styles.panelBody}>
+              <SubtitlePanel
+                subtitles={subtitles}
+                activeIndex={activeIndex}
+                mode={mode}
+                onSelect={(line) => seekTo(line.start, true)}
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className={ended ? styles.quizBarEnded : styles.quizBar}>
+        {ended && <p className={styles.quizReady} role="status">{t('player.quizReady')}</p>}
+        <Link to={`/${lang}/demo/${video.key}/quiz`} className={styles.quizButton}>
+          {t('player.toQuiz')}
+        </Link>
+      </div>
     </section>
   );
 }

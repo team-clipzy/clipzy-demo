@@ -88,7 +88,18 @@
   },
   "player": {
     "toQuiz": "퀴즈 풀기",
-    "placeholder": "이중 자막 플레이어는 T4에서 만들어요."
+    "videoLabel": "유튜브 영상 플레이어",
+    "loadError": "영상을 불러오지 못했어요. 새로고침해 주세요.",
+    "modeLabel": "자막 표시",
+    "mode": {
+      "both": "둘 다",
+      "en": "영어만",
+      "ko": "한국어만"
+    },
+    "listLabel": "자막 문장 목록",
+    "hint": "문장을 누르면 그 장면으로 이동해요.",
+    "learnerNote": "한국인 학습자를 위한 한국어 번역이에요.",
+    "quizReady": "영상 다 봤어요! 퀴즈로 확인해요."
   },
   "quiz": {
     "placeholder": "퀴즈는 T5에서 만들어요."
