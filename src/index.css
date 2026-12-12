@@ -1,0 +1,17 @@
+/* 외부 폰트 (반드시 최상단) */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
+
+/* 디자인 시스템 + 전역 스타일 (presentk0/CLIP 에서 복사) */
+@import "./styles/tokens.css";
+@import "./styles/reset.css";
+@import "./styles/global.css";
+
+/* 접근성: 움직임 줄이기 설정 존중. 전역 리셋이라 !important 예외 허용 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

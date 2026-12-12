@@ -1,0 +1,16 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-cluster);
+}
+
+.title {
+  font-size: var(--semantic-font-heading-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+}
+
+.note {
+  font-size: var(--semantic-font-body-md);
+  color: var(--semantic-text-muted);
+}
