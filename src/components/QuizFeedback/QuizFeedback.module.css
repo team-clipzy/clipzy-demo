@@ -1,0 +1,71 @@
+.correct,
+.wrong {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline);
+  padding: var(--semantic-space-card-bottom);
+  border-radius: var(--semantic-radius-card);
+  border: 2px solid transparent;
+}
+
+.correct {
+  background: var(--semantic-brand-wash);
+  border-color: var(--semantic-brand-tint);
+}
+
+.wrong {
+  background: var(--semantic-state-incorrect-bg);
+  border-color: var(--semantic-state-danger);
+}
+
+.verdict {
+  font-size: var(--semantic-font-heading-sm);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+}
+
+.answer {
+  font-size: var(--semantic-font-body-lg);
+  font-weight: normal;
+}
+
+.explanation {
+  font-size: var(--semantic-font-body-lg);
+  line-height: 1.6;
+  color: var(--semantic-text-body);
+}
+
+.source {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline-tight);
+  margin-top: var(--semantic-space-inline);
+  padding: var(--semantic-space-cluster) var(--semantic-space-gutter);
+  background: var(--semantic-bg-card);
+  border-radius: var(--semantic-radius-chip);
+}
+
+.sourceEn {
+  font-size: var(--semantic-font-body-md);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+}
+
+.sourceKo {
+  font-size: var(--semantic-font-body-sm);
+  color: var(--semantic-text-body);
+}
+
+.scene {
+  align-self: flex-start;
+  margin-top: var(--semantic-space-inline-tight);
+  font-size: var(--semantic-font-body-sm);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  text-decoration: underline;
+}
+
+.scene:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}

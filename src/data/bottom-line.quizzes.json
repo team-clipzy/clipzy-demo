@@ -1,0 +1,96 @@
+[
+  {
+    "id": "q1",
+    "type": "OX",
+    "sentenceId": 4,
+    "question": "Andrew, did you watch the baseball game last night?",
+    "statement": {
+      "ko": "앤드루, 어젯밤 야구 경기 봤어요?",
+      "en": "Anna asks if Andrew watched last night's baseball game."
+    },
+    "answer": "O",
+    "explanation": {
+      "ko": "last night은 ‘어젯밤’, watch the game은 ‘경기를 보다’예요.",
+      "en": "“Last night” means the night before today, and “watch the game” means to see it."
+    }
+  },
+  {
+    "id": "q2",
+    "type": "BLANK",
+    "sentenceId": 5,
+    "question": "Yes, I did. And I saw us ___, again.",
+    "options": [
+      "lose",
+      "win",
+      "play"
+    ],
+    "answer": "lose",
+    "explanation": {
+      "ko": "앤드루는 응원하는 팀이 또 졌다고 말해요. 그래서 새 선수가 필요하다고 하죠.",
+      "en": "Andrew says his team lost again, which is why he wants new players."
+    }
+  },
+  {
+    "id": "q3",
+    "type": "BLANK",
+    "sentenceId": 6,
+    "question": "We need some new ___.",
+    "options": [
+      "players",
+      "coaches",
+      "fans"
+    ],
+    "answer": "players",
+    "explanation": {
+      "ko": "players는 ‘선수들’이에요. 팀이 계속 지니까 새 선수가 필요하다는 뜻이에요.",
+      "en": "“Players” are the people on the team. Andrew thinks the team needs new ones."
+    }
+  },
+  {
+    "id": "q4",
+    "type": "OX",
+    "sentenceId": 7,
+    "question": "Well, they’re getting better. And they tried really hard!",
+    "statement": {
+      "ko": "음, 점점 나빠지고 있어요.",
+      "en": "Anna says the team is getting worse."
+    },
+    "answer": "X",
+    "explanation": {
+      "ko": "getting better는 ‘점점 나아지다’예요. 애나는 팀을 좋게 말하고 있어요.",
+      "en": "“Getting better” means improving. Anna is saying something positive about the team."
+    }
+  },
+  {
+    "id": "q5",
+    "type": "BLANK",
+    "sentenceId": 8,
+    "question": "Yeah, they try hard, but the bottom line is, you have to ___ the ball to win.",
+    "options": [
+      "hit",
+      "catch",
+      "throw",
+      "kick"
+    ],
+    "answer": "hit",
+    "explanation": {
+      "ko": "야구에서 이기려면 공을 쳐야(hit) 해요. 이게 앤드루가 말하는 ‘가장 중요한 점(the bottom line)’이에요.",
+      "en": "In baseball you have to hit the ball to win. That is Andrew's “bottom line.”"
+    }
+  },
+  {
+    "id": "q6",
+    "type": "OX",
+    "sentenceId": 10,
+    "question": "The bottom line means the most basic or important thing to consider in a situation.",
+    "statement": {
+      "ko": "the bottom line은 어떤 상황에서 가장 기본적이거나 중요한 것을 뜻해요.",
+      "en": "“The bottom line” means the most basic or important point."
+    },
+    "answer": "O",
+    "explanation": {
+      "ko": "맞아요. ‘최종 결과’라는 뜻으로도 써요.",
+      "en": "Right. It can also mean the final result or outcome."
+    }
+  }
+]

@@ -1,0 +1,27 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--semantic-space-cluster);
+}
+
+.track {
+  flex: 1;
+  height: 8px;
+  overflow: hidden;
+  background: var(--semantic-bg-surface);
+  border-radius: var(--semantic-radius-pill);
+}
+
+.fill {
+  height: 100%;
+  background: var(--semantic-brand-primary);
+  border-radius: var(--semantic-radius-pill);
+  transition: width 250ms ease-out;
+}
+
+.count {
+  font-size: var(--semantic-font-body-sm);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-muted);
+  font-variant-numeric: tabular-nums;
+}

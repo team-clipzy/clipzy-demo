@@ -24,7 +24,7 @@
 
 .langButton,
 .langActive {
-  padding: var(--semantic-space-inline-tight) var(--semantic-space-cluster);
+  padding: var(--semantic-space-inline-tight) var(--semantic-space-inline);
   font-size: var(--semantic-font-body-sm);
   border: none;
   border-radius: var(--semantic-radius-pill);
@@ -39,7 +39,7 @@
 
 .langActive {
   background: var(--semantic-brand-primary);
-  color: var(--semantic-text-on-brand);
+  color: var(--semantic-text-ink);
   font-weight: var(--primitive-font-weight-bold);
 }
 
@@ -48,4 +48,67 @@
 .logo:focus-visible {
   outline: 2px solid var(--semantic-brand-primary);
   outline-offset: 2px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: var(--semantic-space-inline);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.try,
+.contact {
+  padding: var(--semantic-space-inline) var(--semantic-space-cluster);
+  font-size: var(--semantic-font-body-md);
+  font-weight: var(--primitive-font-weight-bold);
+  border-radius: var(--semantic-radius-button);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 200ms ease-out;
+}
+
+.try {
+  background: var(--semantic-brand-primary);
+  color: var(--semantic-text-ink);
+}
+
+.try:hover {
+  background: var(--semantic-brand-primary-hover);
+}
+
+/* 375px에서는 자리가 좁아 문의 버튼은 숨긴다(히어로·푸터에 있음) */
+.contact {
+  display: none;
+  color: var(--semantic-text-ink);
+}
+
+.contact:hover {
+  background: var(--semantic-bg-surface);
+}
+
+.try:focus-visible,
+.contact:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .right {
+    gap: var(--semantic-space-cluster);
+  }
+
+  .contact {
+    display: inline-block;
+  }
+
+  .try,
+  .contact {
+    padding: var(--semantic-space-inline) var(--semantic-space-gutter);
+  }
 }

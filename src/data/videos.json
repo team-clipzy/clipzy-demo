@@ -1,11 +1,20 @@
 [
   {
-    "key": "sample-1",
-    "youtubeId": "Zj8KIFEDGQQ",
-    "title": { "ko": "임시 샘플 영상 (T1에서 교체)", "en": "Temporary sample video (replaced in T1)" },
-    "channel": "CLIPZY",
-    "permission": "팀 소유 (CLIPZY 데모 영상)",
-    "subtitles": "sample-1.subtitles.json",
-    "quizzes": "sample-1.quizzes.json"
+    "key": "bottom-line",
+    "youtubeId": "XXXXXXXXXXX",
+    "title": {
+      "ko": "English in a Minute: The Bottom Line",
+      "en": "English in a Minute: The Bottom Line"
+    },
+    "channel": "VOA Learning English",
+    "permission": "퍼블릭 도메인 (VOA Learning English, 2025-01-06)",
+    "credit": {
+      "ko": "영상·원고: VOA Learning English (퍼블릭 도메인)",
+      "en": "Video and script: VOA Learning English (public domain)"
+    },
+    "sourceUrl": "https://learningenglish.voanews.com/a/7909060.html",
+    "subtitles": "bottom-line.subtitles.json",
+    "quizzes": "bottom-line.quizzes.json",
+    "draft": true
   }
 ]

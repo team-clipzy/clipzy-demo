@@ -1,0 +1,24 @@
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--semantic-space-inline);
+  list-style: none;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--semantic-space-inline-tight);
+  padding: var(--semantic-space-inline) var(--semantic-space-gutter);
+  font-size: var(--semantic-font-body-md);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  background: var(--semantic-bg-card);
+  border: 1px solid var(--semantic-border-soft);
+  border-radius: var(--semantic-radius-pill);
+}
+
+.check {
+  color: var(--semantic-brand-primary-press);
+}

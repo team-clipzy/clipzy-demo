@@ -7,25 +7,139 @@
     "home": "CLIPZY home",
     "language": "Choose language",
     "ko": "한국어",
-    "en": "English"
+    "en": "English",
+    "try": "Try it",
+    "contact": "Contact"
   },
   "landing": {
     "hero": {
-      "title": "Turn YouTube videos into English lessons",
-      "subtitle": "Korean learners watch with English–Korean dual subtitles, then check themselves with quick quizzes.",
-      "cta": "Try it now"
+      "title": "Turn your videos into English lessons",
+      "subtitle": "Korean learners watch with English–Korean dual subtitles, then check what they understood with quick quizzes. Try it now, no sign-up.",
+      "ctaTry": "Try it on the web",
+      "ctaContact": "Contact us"
     },
-    "placeholder": "The landing page will be built in T3."
+    "badges": {
+      "label": "CLIPZY at a glance",
+      "noLogin": "No sign-up to try",
+      "free": "Free",
+      "bilingual": "Korean & English"
+    },
+    "preview": {
+      "title": "How it works",
+      "caption": "English subtitles with Korean translations for Korean learners sit next to the video, and the current line is highlighted.",
+      "label": "Example of the CLIPZY dual-subtitle screen",
+      "video": "Video",
+      "panel": "Subtitles"
+    },
+    "features": {
+      "title": "What learners can do",
+      "dual": {
+        "title": "Dual subtitles",
+        "body": "Each English line comes with its Korean meaning. Tap a line to jump to that scene."
+      },
+      "quiz": {
+        "title": "Video quizzes",
+        "body": "True/false and fill-in-the-blank questions built from lines in the video, with an explanation after each answer."
+      },
+      "result": {
+        "title": "Results",
+        "body": "See the score, then try again or move on to another video."
+      }
+    },
+    "proof": {
+      "text": "First launched as a Chrome extension and shaped by feedback from real learners"
+    },
+    "creators": {
+      "eyebrow": "For creators",
+      "title": "Your videos, as English lessons for Korean learners",
+      "benefit1": "Your video plays in the official YouTube player, so every view counts toward your channel.",
+      "benefit2": "Once we partner, we build a study screen from the subtitles you uploaded, with Korean translations.",
+      "benefit3": "Your channel name and link appear on the study screen.",
+      "cta": "Partner with us"
+    },
+    "faq": {
+      "title": "FAQ",
+      "q1": {
+        "q": "Is it free?",
+        "a": "Yes, the demo is free."
+      },
+      "q2": {
+        "q": "Do I need to sign in?",
+        "a": "No. You can try it right on this page. Nothing is saved, though."
+      },
+      "q3": {
+        "q": "Which videos are used?",
+        "a": "Only partner creators' videos, videos used with permission, and public domain videos. The demo video is from VOA Learning English (public domain)."
+      },
+      "q4": {
+        "q": "How can creators join?",
+        "a": "Send us your channel link with “Partner with us”. We'll review it and get back to you."
+      },
+      "q5": {
+        "q": "Does it work on phones?",
+        "a": "Yes, it works in mobile browsers too."
+      }
+    }
+  },
+  "footer": {
+    "team": "Team CLIPZY",
+    "contact": "Contact",
+    "copyright": "© 2026 CLIPZY"
   },
   "player": {
     "toQuiz": "Take the quiz",
-    "placeholder": "The dual-subtitle player will be built in T4."
+    "videoLabel": "YouTube video player",
+    "loadError": "We couldn't load the video. Please refresh the page.",
+    "modeLabel": "Subtitle display",
+    "mode": {
+      "both": "Both",
+      "en": "English",
+      "ko": "Korean"
+    },
+    "listLabel": "Subtitle lines",
+    "hint": "Tap a line to jump to that scene.",
+    "learnerNote": "Korean translations are for Korean learners.",
+    "quizReady": "Video finished! Check what you caught with a quiz.",
+    "source": "Original"
   },
   "quiz": {
-    "placeholder": "The quiz will be built in T5."
+    "backToVideo": "Back to the video",
+    "progressLabel": "Quiz progress",
+    "choicesLabel": "Choices",
+    "check": "Check answer",
+    "next": "Next question",
+    "seeResult": "See results",
+    "ox": {
+      "title": "True or false",
+      "instruction": "Does the explanation match the English sentence? Choose O if it does, X if it doesn't.",
+      "O": "True",
+      "X": "False"
+    },
+    "blank": {
+      "title": "Fill in the blank",
+      "instruction": "Choose the word that fits the blank.",
+      "empty": "blank"
+    },
+    "feedback": {
+      "correct": "Correct!",
+      "wrong": "Not quite.",
+      "answerIs": "The answer is",
+      "rewatch": "Watch this scene again"
+    },
+    "result": {
+      "scorePrefix": "Score",
+      "perfect": "Perfect! You caught every line.",
+      "good": "Nice work! Listen again to the lines you missed.",
+      "retry": "No worries. Watch the video once more and try again.",
+      "rewatch": "Watch the video again",
+      "otherVideo": "Try another video",
+      "contact": "Contact us",
+      "retryButton": "Try again"
+    }
   },
   "common": {
     "notFound": "We couldn't find that video.",
-    "backHome": "Back to home"
+    "backHome": "Back to home",
+    "newTab": "Opens in a new tab"
   }
 }

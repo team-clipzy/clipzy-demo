@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "start": 0.5,
+    "end": 3.5,
+    "en": "Welcome to English in a Minute!",
+    "ko": "English in a Minute에 오신 걸 환영해요!"
+  },
+  {
+    "id": 2,
+    "start": 3.5,
+    "end": 8.5,
+    "en": "This piece of paper has lines at the top, middle and bottom.",
+    "ko": "이 종이에는 위, 가운데, 아래에 줄이 있어요."
+  },
+  {
+    "id": 3,
+    "start": 8.5,
+    "end": 12.0,
+    "en": "But what does “the bottom line” mean?",
+    "ko": "그런데 “the bottom line”은 무슨 뜻일까요?"
+  },
+  {
+    "id": 4,
+    "start": 13.0,
+    "end": 16.5,
+    "en": "Andrew, did you watch the baseball game last night?",
+    "ko": "앤드루, 어젯밤 야구 경기 봤어요?"
+  },
+  {
+    "id": 5,
+    "start": 16.5,
+    "end": 20.5,
+    "en": "Yes, I did. And I saw us lose, again.",
+    "ko": "네, 봤어요. 그리고 또 지는 걸 봤죠."
+  },
+  {
+    "id": 6,
+    "start": 20.5,
+    "end": 22.5,
+    "en": "We need some new players.",
+    "ko": "새 선수가 좀 필요해요."
+  },
+  {
+    "id": 7,
+    "start": 23.0,
+    "end": 27.5,
+    "en": "Well, they’re getting better. And they tried really hard!",
+    "ko": "음, 점점 나아지고 있잖아요. 그리고 정말 열심히 했어요!"
+  },
+  {
+    "id": 8,
+    "start": 28.0,
+    "end": 33.5,
+    "en": "Yeah, they try hard, but the bottom line is, you have to hit the ball to win.",
+    "ko": "맞아요, 열심히는 하죠. 그런데 결국 중요한 건, 이기려면 공을 쳐야 한다는 거예요."
+  },
+  {
+    "id": 9,
+    "start": 33.5,
+    "end": 35.5,
+    "en": "They weren’t hitting.",
+    "ko": "공을 못 치더라고요."
+  },
+  {
+    "id": 10,
+    "start": 37.0,
+    "end": 43.5,
+    "en": "The bottom line means the most basic or important thing to consider in a situation.",
+    "ko": "the bottom line은 어떤 상황에서 가장 기본적이거나 중요하게 생각해야 할 것을 뜻해요."
+  },
+  {
+    "id": 11,
+    "start": 43.5,
+    "end": 49.0,
+    "en": "“Bottom line” can also be used to mean the final result or outcome.",
+    "ko": "“bottom line”은 최종 결과라는 뜻으로도 쓸 수 있어요."
+  },
+  {
+    "id": 12,
+    "start": 49.5,
+    "end": 52.0,
+    "en": "And that’s English in a Minute!",
+    "ko": "지금까지 English in a Minute이었어요!"
+  }
+]

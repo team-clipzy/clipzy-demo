@@ -1,16 +1,99 @@
 .page {
   display: flex;
   flex-direction: column;
+  gap: var(--semantic-space-section);
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
   gap: var(--semantic-space-cluster);
 }
 
-.title {
-  font-size: var(--semantic-font-heading-lg);
-  font-weight: var(--primitive-font-weight-bold);
-  color: var(--semantic-text-ink);
-}
-
-.note {
+.backLink {
+  align-self: flex-start;
   font-size: var(--semantic-font-body-md);
   color: var(--semantic-text-muted);
+  text-decoration: none;
+}
+
+.backLink:hover {
+  color: var(--semantic-text-ink);
+  text-decoration: underline;
+}
+
+.backLink:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
+.badge {
+  align-self: flex-start;
+  padding: var(--semantic-space-inline-tight) var(--semantic-space-cluster);
+  font-size: var(--semantic-font-body-md);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  background: var(--semantic-brand-tint);
+  border-radius: var(--semantic-radius-pill);
+}
+
+.badge:focus {
+  outline: none;
+}
+
+.badge:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
+.bottom {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.primary {
+  width: 100%;
+  padding: var(--semantic-space-gutter) var(--semantic-space-section);
+  font-size: var(--semantic-font-body-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  background: var(--semantic-brand-primary);
+  border: none;
+  border-radius: var(--semantic-radius-button);
+  cursor: pointer;
+  transition: background 200ms ease-out;
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--semantic-brand-primary-hover);
+}
+
+.primary:disabled {
+  color: var(--semantic-text-muted);
+  background: var(--semantic-bg-disabled);
+  cursor: not-allowed;
+}
+
+.primary:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--semantic-space-gutter);
+  padding: var(--semantic-space-screen-edge) 0;
+  color: var(--semantic-text-body);
+}
+
+@media (min-width: 768px) {
+  .primary {
+    width: auto;
+    min-width: 200px;
+  }
 }
