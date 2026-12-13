@@ -13,7 +13,7 @@ export default function App() {
         <Route index element={<LandingPage />} />
         <Route path="demo/:videoKey" element={<PlayerPage />} />
         <Route path="demo/:videoKey/quiz" element={<QuizPage />} />
-        <Route path="*" element={<Navigate to="." replace />} />
+        <Route path="*" element={<Navigate to=".." replace />} />
       </Route>
     </Routes>
   );
