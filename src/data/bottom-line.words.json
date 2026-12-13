@@ -1,0 +1,198 @@
+[
+  {
+    "id": "w1",
+    "word": "piece of paper",
+    "match": [
+      "piece of paper"
+    ],
+    "pos": {
+      "ko": "명사구",
+      "en": "noun phrase"
+    },
+    "meaning": {
+      "ko": "종이 한 장",
+      "en": "a single sheet of paper"
+    }
+  },
+  {
+    "id": "w2",
+    "word": "bottom",
+    "match": [
+      "bottom"
+    ],
+    "pos": {
+      "ko": "명사",
+      "en": "noun"
+    },
+    "meaning": {
+      "ko": "맨 아래, 바닥",
+      "en": "the lowest part of something"
+    }
+  },
+  {
+    "id": "w3",
+    "word": "the bottom line",
+    "match": [
+      "bottom line"
+    ],
+    "pos": {
+      "ko": "관용 표현",
+      "en": "idiom"
+    },
+    "meaning": {
+      "ko": "가장 중요한 점, 핵심 / 최종 결과",
+      "en": "the most important point; also the final result"
+    }
+  },
+  {
+    "id": "w4",
+    "word": "last night",
+    "match": [
+      "last night"
+    ],
+    "pos": {
+      "ko": "부사구",
+      "en": "adverb phrase"
+    },
+    "meaning": {
+      "ko": "어젯밤",
+      "en": "the night before today"
+    }
+  },
+  {
+    "id": "w5",
+    "word": "lose",
+    "match": [
+      "lose"
+    ],
+    "pos": {
+      "ko": "동사",
+      "en": "verb"
+    },
+    "meaning": {
+      "ko": "(경기에서) 지다",
+      "en": "to be beaten in a game"
+    }
+  },
+  {
+    "id": "w6",
+    "word": "player",
+    "match": [
+      "players"
+    ],
+    "pos": {
+      "ko": "명사",
+      "en": "noun"
+    },
+    "meaning": {
+      "ko": "선수",
+      "en": "a person who plays a sport"
+    }
+  },
+  {
+    "id": "w7",
+    "word": "get better",
+    "match": [
+      "getting better"
+    ],
+    "pos": {
+      "ko": "동사구",
+      "en": "phrasal verb"
+    },
+    "meaning": {
+      "ko": "나아지다, 좋아지다",
+      "en": "to improve"
+    }
+  },
+  {
+    "id": "w8",
+    "word": "try hard",
+    "match": [
+      "tried really hard",
+      "try hard"
+    ],
+    "pos": {
+      "ko": "동사구",
+      "en": "verb phrase"
+    },
+    "meaning": {
+      "ko": "열심히 하다, 애쓰다",
+      "en": "to make a big effort"
+    }
+  },
+  {
+    "id": "w9",
+    "word": "hit the ball",
+    "match": [
+      "hit the ball"
+    ],
+    "pos": {
+      "ko": "동사구",
+      "en": "verb phrase"
+    },
+    "meaning": {
+      "ko": "공을 치다",
+      "en": "to strike the ball, for example with a bat"
+    }
+  },
+  {
+    "id": "w10",
+    "word": "basic",
+    "match": [
+      "basic"
+    ],
+    "pos": {
+      "ko": "형용사",
+      "en": "adjective"
+    },
+    "meaning": {
+      "ko": "기본적인",
+      "en": "simple and most important"
+    }
+  },
+  {
+    "id": "w11",
+    "word": "consider",
+    "match": [
+      "consider"
+    ],
+    "pos": {
+      "ko": "동사",
+      "en": "verb"
+    },
+    "meaning": {
+      "ko": "고려하다, 잘 생각해 보다",
+      "en": "to think carefully about something"
+    }
+  },
+  {
+    "id": "w12",
+    "word": "situation",
+    "match": [
+      "situation"
+    ],
+    "pos": {
+      "ko": "명사",
+      "en": "noun"
+    },
+    "meaning": {
+      "ko": "상황",
+      "en": "the conditions at a particular time"
+    }
+  },
+  {
+    "id": "w13",
+    "word": "outcome",
+    "match": [
+      "outcome"
+    ],
+    "pos": {
+      "ko": "명사",
+      "en": "noun"
+    },
+    "meaning": {
+      "ko": "결과",
+      "en": "the result of an action or event"
+    }
+  }
+]

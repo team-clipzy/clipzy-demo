@@ -85,6 +85,61 @@
   box-shadow: var(--semantic-shadow-card);
 }
 
+.tabs {
+  display: flex;
+  gap: var(--semantic-space-inline-tight);
+  border-bottom: 1px solid var(--semantic-border-soft);
+}
+
+.tab,
+.tabActive {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--semantic-space-inline-tight);
+  margin-bottom: -1px;
+  padding: var(--semantic-space-inline) var(--semantic-space-cluster);
+  font-size: var(--semantic-font-body-md);
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+}
+
+.tab {
+  color: var(--semantic-text-muted);
+}
+
+.tabActive {
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  border-bottom-color: var(--semantic-brand-primary-press);
+}
+
+.tab:focus-visible,
+.tabActive:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: -2px;
+}
+
+.count {
+  min-width: 20px;
+  padding: 0 var(--semantic-space-inline-tight);
+  font-size: var(--semantic-font-caption);
+  font-weight: var(--primitive-font-weight-bold);
+  text-align: center;
+  color: var(--semantic-text-ink);
+  background: var(--semantic-brand-tint);
+  border-radius: var(--semantic-radius-pill);
+}
+
+.tabPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-cluster);
+  flex: 1;
+  min-height: 0;
+}
+
 .panelHead {
   display: flex;
   flex-direction: column;

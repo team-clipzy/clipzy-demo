@@ -1,0 +1,92 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline);
+  margin-top: var(--semantic-space-inline-tight);
+  padding: var(--semantic-space-cluster) var(--semantic-space-gutter);
+  background: var(--semantic-bg-card);
+  border: 2px solid var(--semantic-brand-primary);
+  border-radius: var(--semantic-radius-chip);
+  box-shadow: var(--semantic-shadow-subtle);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: var(--semantic-space-inline);
+}
+
+.word {
+  font-size: var(--semantic-font-body-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+}
+
+.pos {
+  padding: 0 var(--semantic-space-inline);
+  font-size: var(--semantic-font-caption);
+  color: var(--semantic-text-muted);
+  background: var(--semantic-bg-surface);
+  border-radius: var(--semantic-radius-pill);
+}
+
+.close {
+  margin-left: auto;
+  padding: var(--semantic-space-inline-tight) var(--semantic-space-inline);
+  font-size: var(--semantic-font-body-sm);
+  color: var(--semantic-text-muted);
+  background: transparent;
+  border: none;
+  border-radius: var(--semantic-radius-chip);
+  cursor: pointer;
+}
+
+.meaning {
+  font-size: var(--semantic-font-body-md);
+  line-height: 1.5;
+  color: var(--semantic-text-ink);
+  word-break: keep-all;
+}
+
+.meaningKo {
+  font-size: var(--semantic-font-body-sm);
+  color: var(--semantic-text-body);
+}
+
+.koLabel {
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-muted);
+}
+
+.add,
+.added {
+  align-self: flex-start;
+  padding: var(--semantic-space-inline) var(--semantic-space-gutter);
+  font-size: var(--semantic-font-body-sm);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  border-radius: var(--semantic-radius-button);
+  cursor: pointer;
+  transition: background 200ms ease-out;
+}
+
+.add {
+  background: var(--semantic-brand-primary);
+  border: 2px solid var(--semantic-brand-primary);
+}
+
+.add:hover {
+  background: var(--semantic-brand-primary-hover);
+}
+
+.added {
+  background: var(--semantic-brand-wash);
+  border: 2px solid var(--semantic-brand-primary-press);
+}
+
+.close:focus-visible,
+.add:focus-visible,
+.added:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}

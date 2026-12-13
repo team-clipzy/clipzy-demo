@@ -5,6 +5,9 @@ import { getVideoData } from '../../data/videoData.js';
 import useYouTubePlayer, { PLAYER_STATE } from '../../hooks/useYouTubePlayer.js';
 import SubtitlePanel from '../../components/SubtitlePanel/SubtitlePanel.jsx';
 import SubtitleModeToggle from '../../components/SubtitleModeToggle/SubtitleModeToggle.jsx';
+import WordList from '../../components/WordList/WordList.jsx';
+import useCollectedWords from '../../hooks/useCollectedWords.js';
+import { buildMatcher, segmentWords } from '../../utils/segmentWords.js';
 import styles from './PlayerPage.module.css';
 
 // start <= t < end 인 문장 위치. 없으면 -1
@@ -29,6 +32,10 @@ export default function PlayerPage() {
   const data = useMemo(() => getVideoData(videoKey), [videoKey]);
   const startSeconds = Math.max(0, Number(searchParams.get('t')) || 0);
   const [mode, setMode] = useState('both');
+  const [tab, setTab] = useState('subtitles');
+  const { ids: collectedIds, toggle: toggleWord, remove: removeWord } = useCollectedWords(videoKey);
+  const words = useMemo(() => data?.words ?? [], [data]);
+  const matcher = useMemo(() => buildMatcher(words), [words]);
 
   const { containerRef, error, state, currentTime, seekTo } = useYouTubePlayer(
     data?.video.youtubeId,
@@ -45,6 +52,11 @@ export default function PlayerPage() {
   }
 
   const { video, subtitles } = data;
+  const collectedWords = collectedIds.map((id) => words.find((w) => w.id === id)).filter(Boolean);
+  // 단어가 처음 나오는 문장
+  const findLine = (word) =>
+    subtitles.find((line) => segmentWords(line.en, matcher).some((part) => part.word?.id === word.id));
+  const playLine = (line) => seekTo(line.start, true);
   const activeIndex = findActiveIndex(subtitles, currentTime);
   const ended = state === PLAYER_STATE.ENDED;
 
@@ -76,19 +88,55 @@ export default function PlayerPage() {
 
         <div className={styles.panelBox}>
           <div className={styles.panelInner}>
-            <div className={styles.panelHead}>
-              <SubtitleModeToggle mode={mode} onChange={setMode} />
-              <p className={styles.hint}>{t('player.hint')}</p>
-              {lang === 'en' && <p className={styles.learnerNote}>{t('player.learnerNote')}</p>}
+            <div className={styles.tabs} role="tablist" aria-label={t('player.tabs.label')}>
+              {['subtitles', 'words'].map((name) => (
+                <button
+                  key={name}
+                  id={`tab-${name}`}
+                  type="button"
+                  role="tab"
+                  className={tab === name ? styles.tabActive : styles.tab}
+                  aria-selected={tab === name}
+                  aria-controls={`tabpanel-${name}`}
+                  onClick={() => setTab(name)}
+                >
+                  {t(`player.tabs.${name}`)}
+                  {name === 'words' && <span className={styles.count}>{collectedWords.length}</span>}
+                </button>
+              ))}
             </div>
-            <div className={styles.panelBody}>
-              <SubtitlePanel
-                subtitles={subtitles}
-                activeIndex={activeIndex}
-                mode={mode}
-                onSelect={(line) => seekTo(line.start, true)}
-              />
-            </div>
+
+            {tab === 'subtitles' ? (
+              <div id="tabpanel-subtitles" role="tabpanel" aria-labelledby="tab-subtitles" className={styles.tabPanel}>
+                <div className={styles.panelHead}>
+                  <SubtitleModeToggle mode={mode} onChange={setMode} />
+                  <p className={styles.hint}>{t('player.hint')}</p>
+                  {lang === 'en' && <p className={styles.learnerNote}>{t('player.learnerNote')}</p>}
+                </div>
+                <div className={styles.panelBody}>
+                  <SubtitlePanel
+                    subtitles={subtitles}
+                    activeIndex={activeIndex}
+                    mode={mode}
+                    onSelect={playLine}
+                    words={words}
+                    collectedIds={collectedIds}
+                    onToggleWord={toggleWord}
+                  />
+                </div>
+              </div>
+            ) : (
+              <div id="tabpanel-words" role="tabpanel" aria-labelledby="tab-words" className={styles.tabPanel}>
+                <div className={styles.panelBody}>
+                  <WordList
+                    words={collectedWords}
+                    findLine={findLine}
+                    onScene={playLine}
+                    onRemove={removeWord}
+                  />
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </div>

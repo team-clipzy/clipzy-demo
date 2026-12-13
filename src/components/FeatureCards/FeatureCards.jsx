@@ -4,7 +4,7 @@ import styles from './FeatureCards.module.css';
 const FEATURES = [
   { key: 'dual', icon: 'Aa' },
   { key: 'quiz', icon: 'OX' },
-  { key: 'result', icon: '✓' },
+  { key: 'words', icon: '+' },
 ];
 
 export default function FeatureCards() {

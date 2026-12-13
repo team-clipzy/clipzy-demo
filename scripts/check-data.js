@@ -86,6 +86,28 @@ videos.forEach((v, i) => {
   }
 });
 
+// 단어장 표현 (선택): 뜻·품사 한·영, match 문자열이 자막 영어 문장에 실제로 있는지
+videos.forEach((v) => {
+  if (!v.words) return;
+  if (!fs.existsSync(path.join(DATA, v.words))) return errors.push(`${v.words} 없음`);
+  const list = read(v.words);
+  const subs = fs.existsSync(path.join(DATA, v.subtitles || '')) ? read(v.subtitles) : [];
+  const text = subs.map((s) => s.en.toLowerCase()).join('\n');
+  const ids = new Set();
+  list.forEach((w, i) => {
+    const at = (msg) => errors.push(`${v.words} [${i}] ${msg}`);
+    if (!isText(w.id) || ids.has(w.id)) at(`id 없음 또는 중복 (${w.id})`);
+    ids.add(w.id);
+    if (!isText(w.word)) at('word 필요');
+    if (!isLangText(w.pos)) at('pos.ko·en 필요');
+    if (!isLangText(w.meaning)) at('meaning.ko·en 필요');
+    if (!Array.isArray(w.match) || w.match.length === 0) at('match 배열 필요');
+    else w.match.forEach((m) => {
+      if (!new RegExp(`\\b${m.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(text)) at(`"${m}"가 자막에 없음`);
+    });
+  });
+});
+
 warnings.forEach((w) => console.warn(`경고: ${w}`));
 if (errors.length) {
   errors.forEach((e) => console.error(`오류: ${e}`));
