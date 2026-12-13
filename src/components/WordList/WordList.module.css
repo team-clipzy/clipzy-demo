@@ -1,0 +1,93 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline);
+  height: 100%;
+  overflow-y: auto;
+  list-style: none;
+  overscroll-behavior: contain;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-inline-tight);
+  padding: var(--semantic-space-cluster) var(--semantic-space-gutter);
+  background: var(--semantic-bg-surface-soft);
+  border-radius: var(--semantic-radius-chip);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: var(--semantic-space-inline);
+}
+
+.word {
+  font-size: var(--semantic-font-body-lg);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+}
+
+.pos {
+  padding: 0 var(--semantic-space-inline);
+  font-size: var(--semantic-font-caption);
+  color: var(--semantic-text-muted);
+  background: var(--semantic-bg-card);
+  border-radius: var(--semantic-radius-pill);
+}
+
+.meaning {
+  font-size: var(--semantic-font-body-md);
+  color: var(--semantic-text-ink);
+  word-break: keep-all;
+}
+
+.sentence {
+  font-size: var(--semantic-font-body-sm);
+  color: var(--semantic-text-muted);
+}
+
+.actions {
+  display: flex;
+  gap: var(--semantic-space-inline);
+  margin-top: var(--semantic-space-inline-tight);
+}
+
+.action {
+  padding: var(--semantic-space-inline-tight) var(--semantic-space-cluster);
+  font-size: var(--semantic-font-body-sm);
+  font-weight: var(--primitive-font-weight-bold);
+  color: var(--semantic-text-ink);
+  background: var(--semantic-bg-card);
+  border: 1px solid var(--semantic-border-default);
+  border-radius: var(--semantic-radius-button);
+  cursor: pointer;
+}
+
+.action:hover {
+  background: var(--semantic-bg-surface);
+}
+
+.action:focus-visible {
+  outline: 2px solid var(--semantic-brand-primary);
+  outline-offset: 2px;
+}
+
+.empty {
+  padding: var(--semantic-space-section) var(--semantic-space-gutter);
+  font-size: var(--semantic-font-body-md);
+  line-height: 1.6;
+  color: var(--semantic-text-muted);
+  text-align: center;
+  word-break: keep-all;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

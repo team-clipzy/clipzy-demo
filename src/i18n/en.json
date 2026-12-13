@@ -41,9 +41,9 @@
         "title": "Video quizzes",
         "body": "True/false and fill-in-the-blank questions built from lines in the video, with an explanation after each answer."
       },
-      "result": {
-        "title": "Results",
-        "body": "See the score, then try again or move on to another video."
+      "words": {
+        "title": "Collect words",
+        "body": "Tap an underlined phrase in the subtitles to see what it means and save it to your word list."
       }
     },
     "proof": {
@@ -97,10 +97,16 @@
       "ko": "Korean"
     },
     "listLabel": "Subtitle lines",
-    "hint": "Tap a line to jump to that scene.",
+    "hint": "Tap a line to jump to that scene, or an underlined phrase to see its meaning.",
     "learnerNote": "Korean translations are for Korean learners.",
     "quizReady": "Video finished! Check what you caught with a quiz.",
-    "source": "Original"
+    "source": "Original",
+    "playLine": "Play from this line",
+    "tabs": {
+      "label": "Panel view",
+      "subtitles": "Subtitles",
+      "words": "My words"
+    }
   },
   "quiz": {
     "backToVideo": "Back to the video",
@@ -141,5 +147,16 @@
     "notFound": "We couldn't find that video.",
     "backHome": "Back to home",
     "newTab": "Opens in a new tab"
+  },
+  "word": {
+    "cardLabel": "Word meaning",
+    "add": "Save to my words",
+    "added": "Saved",
+    "close": "Close",
+    "remove": "Remove",
+    "scene": "Play scene",
+    "empty": "Tap an underlined phrase in the subtitles to start collecting words.",
+    "listLabel": "Collected words",
+    "koMeaning": "In Korean:"
   }
 }
