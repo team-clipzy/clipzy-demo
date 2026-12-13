@@ -14,7 +14,6 @@
     },
     "sourceUrl": "https://learningenglish.voanews.com/a/7909060.html",
     "subtitles": "bottom-line.subtitles.json",
-    "quizzes": "bottom-line.quizzes.json",
-    "draft": true
+    "quizzes": "bottom-line.quizzes.json"
   }
 ]

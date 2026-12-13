@@ -24,6 +24,6 @@ The bottom line means the most basic or important thing to consider in a situati
 
 1. ~~유튜브 ID~~ → `K9sRWHidjDk` 완료
 2. ~~설명란 대본 대조~~ → 일치 완료
-3. 타이밍: 영상 보며 `bottom-line.subtitles.json`의 `start`·`end`(초) 수정. 지금 값은 **추정치**
+3. ~~타이밍~~ → 2026-12-13 사람이 영상 보고 초 단위로 측정, 영상 속 VOA 화면 문구와 대조해 12문장에 맞춤(끝 = 측정한 끝 초 + 1)
 4. 한국어 번역(`ko`)·퀴즈 해설 검수
-5. 끝나면 `videos.json`의 `"draft": true` 삭제 → `node scripts/check-data.js --strict` 통과 확인
+5. ~~`draft` 삭제~~ → 완료, `--strict` 통과
