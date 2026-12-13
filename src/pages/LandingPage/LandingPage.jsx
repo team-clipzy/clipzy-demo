@@ -23,8 +23,9 @@ export default function LandingPage() {
     if (!hash) return;
     const target = document.getElementById(hash.slice(1));
     if (!target) return;
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    // 백그라운드 탭에서는 부드러운 스크롤이 멈출 수 있어 바로 이동
+    const instant = document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    target.scrollIntoView({ behavior: instant ? 'auto' : 'smooth', block: 'start' });
   }, [hash, lang]);
 
   return (
